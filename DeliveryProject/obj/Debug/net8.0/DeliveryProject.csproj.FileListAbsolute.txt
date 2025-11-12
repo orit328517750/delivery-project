@@ -1,0 +1,97 @@
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\bin\Debug\net8.0\appsettings.Development.json
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\bin\Debug\net8.0\appsettings.json
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\bin\Debug\net8.0\DeliveryProject.exe
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\bin\Debug\net8.0\DeliveryProject.deps.json
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\bin\Debug\net8.0\DeliveryProject.runtimeconfig.json
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\bin\Debug\net8.0\DeliveryProject.dll
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\bin\Debug\net8.0\DeliveryProject.pdb
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.csproj.AssemblyReference.cache
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.AssemblyInfoInputs.cache
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.AssemblyInfo.cs
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.csproj.CoreCompileInputs.cache
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.MvcApplicationPartsAssemblyInfo.cs
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.MvcApplicationPartsAssemblyInfo.cache
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets.build.json
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets.development.json
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets\msbuild.DeliveryProject.Microsoft.AspNetCore.StaticWebAssets.props
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets\msbuild.build.DeliveryProject.props
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.DeliveryProject.props
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.DeliveryProject.props
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets.pack.json
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\scopedcss\bundle\DeliveryProject.styles.css
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\Delivery.00F032F7.Up2Date
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.dll
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\refint\DeliveryProject.dll
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.pdb
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.genruntimeconfig.cache
+C:\תיכנות שנה ב\net cor\DeliveryProject\DeliveryProject\obj\Debug\net8.0\ref\DeliveryProject.dll
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\bin\Debug\net8.0\appsettings.Development.json
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\bin\Debug\net8.0\appsettings.json
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\bin\Debug\net8.0\DeliveryProject.exe
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\bin\Debug\net8.0\DeliveryProject.deps.json
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\bin\Debug\net8.0\DeliveryProject.runtimeconfig.json
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\bin\Debug\net8.0\DeliveryProject.dll
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\bin\Debug\net8.0\DeliveryProject.pdb
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\bin\Debug\net8.0\Microsoft.OpenApi.dll
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.csproj.AssemblyReference.cache
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.GeneratedMSBuildEditorConfig.editorconfig
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.AssemblyInfoInputs.cache
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.AssemblyInfo.cs
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.csproj.CoreCompileInputs.cache
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.MvcApplicationPartsAssemblyInfo.cs
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.MvcApplicationPartsAssemblyInfo.cache
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.sourcelink.json
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets.build.json
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets.development.json
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets\msbuild.DeliveryProject.Microsoft.AspNetCore.StaticWebAssets.props
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets\msbuild.build.DeliveryProject.props
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.DeliveryProject.props
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.DeliveryProject.props
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets.pack.json
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\scopedcss\bundle\DeliveryProject.styles.css
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\Delivery.00F032F7.Up2Date
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.dll
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\refint\DeliveryProject.dll
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.pdb
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.genruntimeconfig.cache
+T:\Group A\C#\.net\אורית צדוק\DeliveryProject\DeliveryProject\obj\Debug\net8.0\ref\DeliveryProject.dll
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\bin\Debug\net8.0\appsettings.Development.json
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\bin\Debug\net8.0\appsettings.json
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\bin\Debug\net8.0\DeliveryProject.exe
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\bin\Debug\net8.0\DeliveryProject.deps.json
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\bin\Debug\net8.0\DeliveryProject.runtimeconfig.json
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\bin\Debug\net8.0\DeliveryProject.dll
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\bin\Debug\net8.0\DeliveryProject.pdb
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.csproj.AssemblyReference.cache
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.AssemblyInfoInputs.cache
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.AssemblyInfo.cs
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.csproj.CoreCompileInputs.cache
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.MvcApplicationPartsAssemblyInfo.cs
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.MvcApplicationPartsAssemblyInfo.cache
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets.build.json
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets.development.json
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets\msbuild.DeliveryProject.Microsoft.AspNetCore.StaticWebAssets.props
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets\msbuild.build.DeliveryProject.props
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.DeliveryProject.props
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.DeliveryProject.props
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\staticwebassets.pack.json
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\scopedcss\bundle\DeliveryProject.styles.css
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\Delivery.00F032F7.Up2Date
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.dll
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\refint\DeliveryProject.dll
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.pdb
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\DeliveryProject.genruntimeconfig.cache
+C:\תיכנות שנה ב\net cor\30.10\DeliveryProject\DeliveryProject\obj\Debug\net8.0\ref\DeliveryProject.dll
