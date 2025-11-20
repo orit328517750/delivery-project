@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace DeliveryProject.Classes
+namespace DeliveryProject.Core.Models
 {
     public class Package
     {

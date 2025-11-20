@@ -88,6 +88,16 @@
         "frameworkReferences": [
           "Microsoft.AspNetCore.App"
         ]
+      },
+      "Delivery.Service/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Delivery.Service.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Delivery.Service.dll": {}
+        }
       }
     }
   },
@@ -439,10 +449,16 @@
         "swashbuckle.aspnetcore.swaggerui.6.6.2.nupkg.sha512",
         "swashbuckle.aspnetcore.swaggerui.nuspec"
       ]
+    },
+    "Delivery.Service/1.0.0": {
+      "type": "project",
+      "path": "../Delivery.Service/Delivery.Service.csproj",
+      "msbuildProject": "../Delivery.Service/Delivery.Service.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net8.0": [
+      "Delivery.Service >= 1.0.0",
       "Swashbuckle.AspNetCore >= 6.6.2"
     ]
   },
@@ -453,11 +469,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\תיכנות שנה ב\\net cor\\30.10\\DeliveryProject\\DeliveryProject\\DeliveryProject.csproj",
+      "projectUniqueName": "C:\\תיכנות שנה ב\\net cor\\13.11\\DeliveryProject\\DeliveryProject\\DeliveryProject.csproj",
       "projectName": "DeliveryProject",
-      "projectPath": "C:\\תיכנות שנה ב\\net cor\\30.10\\DeliveryProject\\DeliveryProject\\DeliveryProject.csproj",
+      "projectPath": "C:\\תיכנות שנה ב\\net cor\\13.11\\DeliveryProject\\DeliveryProject\\DeliveryProject.csproj",
       "packagesPath": "C:\\Users\\אריאל\\.nuget\\packages\\",
-      "outputPath": "C:\\תיכנות שנה ב\\net cor\\30.10\\DeliveryProject\\DeliveryProject\\obj\\",
+      "outputPath": "C:\\תיכנות שנה ב\\net cor\\13.11\\DeliveryProject\\DeliveryProject\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -478,7 +494,11 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\תיכנות שנה ב\\net cor\\13.11\\DeliveryProject\\Delivery.Service\\Delivery.Service.csproj": {
+              "projectPath": "C:\\תיכנות שנה ב\\net cor\\13.11\\DeliveryProject\\Delivery.Service\\Delivery.Service.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

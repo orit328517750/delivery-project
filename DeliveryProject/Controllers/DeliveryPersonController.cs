@@ -1,4 +1,5 @@
-﻿using DeliveryProject.Classes;
+﻿using Delivery.Service;
+using DeliveryProject.Core.Models;
 using Microsoft.AspNetCore.Mvc;
 
 // For more information on enabling Web API for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
@@ -10,17 +11,17 @@ namespace DeliveryProject.Controllers
     public class DeliveryPersonController : ControllerBase
     {
 
-        private readonly IDataContext _dataContext;
+        private readonly DeliveryPersonService _deliveryPersonService;
 
-        public DeliveryPersonController(IDataContext dataContext)
+        public DeliveryPersonController(IDeliveryPersonService deliveryPersonService)
         {
-            _dataContext = dataContext;
+            _DeliveryPersonService = deliveryPersonService;
         }
         // GET: api/<DeliveryPersonController>
         [HttpGet]
-        public IEnumerable<DeliveryPerson> Get()
+        public ActionResult Get()
         {
-            return _dataContext.DeliveryPeople;
+            return Ok(_DeliveryPersonService.GetDeliveryPerson());
         }
 
         // GET api/<DeliveryPersonController>/5

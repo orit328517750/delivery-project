@@ -1794,10 +1794,21 @@
           "build/net6.0/xunit.runner.visualstudio.props": {}
         }
       },
+      "Delivery.Service/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Delivery.Service.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Delivery.Service.dll": {}
+        }
+      },
       "DeliveryProject/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
+          "Delivery.Service": "1.0.0",
           "Swashbuckle.AspNetCore": "6.6.2"
         },
         "compile": {
@@ -5947,6 +5958,11 @@
         "xunit.runner.visualstudio.nuspec"
       ]
     },
+    "Delivery.Service/1.0.0": {
+      "type": "project",
+      "path": "../Delivery.Service/Delivery.Service.csproj",
+      "msbuildProject": "../Delivery.Service/Delivery.Service.csproj"
+    },
     "DeliveryProject/1.0.0": {
       "type": "project",
       "path": "../DeliveryProject/DeliveryProject.csproj",
@@ -5969,11 +5985,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\תיכנות שנה ב\\net cor\\30.10\\DeliveryProject\\DeliveryTests\\DeliveryTests.csproj",
+      "projectUniqueName": "C:\\תיכנות שנה ב\\net cor\\13.11\\DeliveryProject\\DeliveryTests\\DeliveryTests.csproj",
       "projectName": "DeliveryTests",
-      "projectPath": "C:\\תיכנות שנה ב\\net cor\\30.10\\DeliveryProject\\DeliveryTests\\DeliveryTests.csproj",
+      "projectPath": "C:\\תיכנות שנה ב\\net cor\\13.11\\DeliveryProject\\DeliveryTests\\DeliveryTests.csproj",
       "packagesPath": "C:\\Users\\אריאל\\.nuget\\packages\\",
-      "outputPath": "C:\\תיכנות שנה ב\\net cor\\30.10\\DeliveryProject\\DeliveryTests\\obj\\",
+      "outputPath": "C:\\תיכנות שנה ב\\net cor\\13.11\\DeliveryProject\\DeliveryTests\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -5995,8 +6011,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\תיכנות שנה ב\\net cor\\30.10\\DeliveryProject\\DeliveryProject\\DeliveryProject.csproj": {
-              "projectPath": "C:\\תיכנות שנה ב\\net cor\\30.10\\DeliveryProject\\DeliveryProject\\DeliveryProject.csproj"
+            "C:\\תיכנות שנה ב\\net cor\\13.11\\DeliveryProject\\DeliveryProject\\DeliveryProject.csproj": {
+              "projectPath": "C:\\תיכנות שנה ב\\net cor\\13.11\\DeliveryProject\\DeliveryProject\\DeliveryProject.csproj"
             }
           }
         }
